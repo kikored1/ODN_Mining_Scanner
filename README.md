@@ -1,2 +1,2 @@
-# ODN_Mining_Scanner
+# EVE_Mining_Scanner
 Mining scanner tool
